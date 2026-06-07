@@ -1,0 +1,12 @@
+DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>بطاقتي</title>
+</head>
+<body style="text-align: center; font-family: sans-serif; padding-top: 100px;">
+    <h1>هل تحبينني قتو؟</h1>
+    <button onclick="alert('أنا أيضاً أحبك!')">نعم</button>
+    <button onmouseover="this.style.position='absolute'; this.style.left=Math.random()*200+'px'; this.style.top=Math.random()*200+'px';">لا</button>
+</body>
+</html>
